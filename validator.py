@@ -15,8 +15,3 @@ class UserInputValidator:
     
     def display_message(self):
         print("Validated succesfully.")
-
-
-validator = UserInputValidator()
-
-print(validator.validate_postivie_integers(["1", "5", "-3", "hello"]))
