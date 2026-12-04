@@ -1,0 +1,5 @@
+
+In the validator.py we have a python class called UserInputValidator with a method claled validate_positive_integers.
+This method accepts a list of strings, identifies the strings that represent positive integers and returns these values as a new list of integers.
+The method first does a loop through the list of strings, checks if the value is positive, appends it to the result list as an integer. 
+Before returning the result, it calls the display_message message.
